@@ -12,7 +12,7 @@ Reusable AI-video formula that locks one animated character's look and voice acr
 node main.ts
 ```
 
-Writes the entry (995 characters) to `/output/entry.txt`. Requires Node 22.18 or later; no dependencies, no network.
+Writes the entry (993 characters) to `/output/entry.txt`. Requires Node 22.18 or later; no dependencies, no network.
 
 ---
 
